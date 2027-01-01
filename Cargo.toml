@@ -24,7 +24,7 @@ clap_complete = "4.6.11"
 comfy-table = "8.0.0"
 csv = "1.4.0"
 dirs = "7.0.0"
-ipnetwork = { version = "0.21.1", features = ["serde"] }
+ipnetwork = { version = "0.22.0", features = ["serde"] }
 log = "0.4.32"
 reqwest = { version = "0.13.5", features = ["blocking"] }
 serde = { version = "1.0.228", features = ["derive", "rc"] }
